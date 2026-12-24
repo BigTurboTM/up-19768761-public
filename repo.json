@@ -3,7 +3,7 @@
     "Author": "uPose",
     "Name": "uPose",
     "InternalName": "uPose",
-    "AssemblyVersion": "0.1.0.190",
+    "AssemblyVersion": "0.1.0.194",
     "Description": "Captures a character exactly as it is drawn right now, with its gear, mods and pose, and sends it to the uPose plugin in Unreal Engine 5.9. Works in GPose and outside it. A personal tool that is not distributed.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -22,13 +22,13 @@
     "LoadPriority": 0,
     "Punchline": "Send a character from the game to Unreal Engine with one button.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.190/uPose-0.1.0.190.zip",
-    "DownloadLinkUpdate": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.190/uPose-0.1.0.190.zip",
-    "DownloadLinkTesting": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.190/uPose-0.1.0.190.zip",
+    "DownloadLinkInstall": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.194/uPose-0.1.0.194.zip",
+    "DownloadLinkUpdate": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.194/uPose-0.1.0.194.zip",
+    "DownloadLinkTesting": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.194/uPose-0.1.0.194.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798074845,
-    "Changelog": "- Run the checks on studiobook (#186)\n- Soften hair roots at the scalp and root braided-in hair at the hairline (#178)\n- Pre-render tails: fur grown as one coat over the whole tail (#181)\n- Pre-render hair shows the brightness the game's hair does (#177)\n- Clothes on MetaHuman conversions: convert dressed characters, fit their clothes, live cloth (#174)\n- MetaHuman scales: tunable grit, horns and tail in the same scales (#173)"
+    "LastUpdate": 1798138506,
+    "Changelog": "- Checks: write the files again with LF where the runner has a Git of its own (#190)\n- Work hair out once at rest, weigh its evidence, check it, and give knots hair (#183)\n- MetaHuman skin relief: muscles without blobs, the normal map at a strength of its own (#179)\n- Keep strand hair in place while soft flesh is not simulated (#182)"
   }
 ]
