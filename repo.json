@@ -3,7 +3,7 @@
     "Author": "uPose",
     "Name": "uPose",
     "InternalName": "uPose",
-    "AssemblyVersion": "0.1.0.200",
+    "AssemblyVersion": "0.1.0.246",
     "Description": "Captures a character exactly as it is drawn right now, with its gear, mods and pose, and sends it to the uPose plugin in Unreal Engine 5.9. Works in GPose and outside it. A personal tool that is not distributed.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -22,13 +22,13 @@
     "LoadPriority": 0,
     "Punchline": "Send a character from the game to Unreal Engine with one button.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.200/uPose-0.1.0.200.zip",
-    "DownloadLinkUpdate": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.200/uPose-0.1.0.200.zip",
-    "DownloadLinkTesting": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.200/uPose-0.1.0.200.zip",
+    "DownloadLinkInstall": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.246/uPose-0.1.0.246.zip",
+    "DownloadLinkUpdate": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.246/uPose-0.1.0.246.zip",
+    "DownloadLinkTesting": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.246/uPose-0.1.0.246.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798190538,
-    "Changelog": "- Push the planet's clouds aside with a uPose Cloud Force (#187)\n- Planet clouds: uPose's own renderer, from the ground to space (#184)"
+    "LastUpdate": 1798220281,
+    "Changelog": "- Planet: Unreal draws the sky itself and the stars are added to it; no more pattern across the sky\n- Merge main into the planet's branch\n- Push the planet's clouds aside with a uPose Cloud Force (#187)\n- Merge remote-tracking branch 'origin/main' into planet-next\n- Planet clouds: uPose's own renderer, from the ground to space (#184)\n- Planet: a name that is a type in Unreal's shaders, and tests that know those types [skip ci]\n- Planet: sharp land at every height, real ranges and climates, regions with their past, Limsa as one city [skip ci]\n- A full-size planet that carries the captured zones (#175)\n- MetaHuman scales: each one a hard plate of its own, detail drawn from its shape (#172)\n- Convert to MetaHuman: game iris in MetaHuman's eyes, lashes and brows as the game's (#170)\n- Modelled scales: push the skin back under the shell, read the game skin along its normals (#165)\n- Window lights turn with the time of day and keep their texture sharp (#146)"
   }
 ]
