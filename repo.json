@@ -3,7 +3,7 @@
     "Author": "uPose",
     "Name": "uPose",
     "InternalName": "uPose",
-    "AssemblyVersion": "0.1.0.316",
+    "AssemblyVersion": "0.1.0.319",
     "Description": "Captures a character exactly as it is drawn right now, with its gear, mods and pose, and sends it to the uPose plugin in Unreal Engine 5.9. Works in GPose and outside it. A personal tool that is not distributed.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -22,13 +22,13 @@
     "LoadPriority": 0,
     "Punchline": "Send a character from the game to Unreal Engine with one button.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.316/uPose-0.1.0.316.zip",
-    "DownloadLinkUpdate": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.316/uPose-0.1.0.316.zip",
-    "DownloadLinkTesting": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.316/uPose-0.1.0.316.zip",
+    "DownloadLinkInstall": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.319/uPose-0.1.0.319.zip",
+    "DownloadLinkUpdate": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.319/uPose-0.1.0.319.zip",
+    "DownloadLinkTesting": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.319/uPose-0.1.0.319.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798237103,
-    "Changelog": "- Planet clouds with weather, shadows and wind; the zones' materials and the low sky on the planet (#195)\n- Soft flesh: uPose's own solver, which gives, squashes and bounces (#185)\n- Merge the planet's own plant, grass and effect materials\n- Merge remote-tracking branch 'origin/claude/project-thread-6zrrxz' into claude/project-thread-vlgg91\n- Merge the planet's branch: new ground, woods and the added stars\n- Planet: Unreal draws the sky itself and the stars are added to it; no more pattern across the sky\n- Merge main into the planet's branch\n- Push the planet's clouds aside with a uPose Cloud Force (#187)\n- Clouds: hide smoke and waterfalls behind them, no ground colour under storms, and no shadow of clouds that are switched off\n- Planet: its own versions of the zones' plant, grass and effect materials\n- Clouds: an overcast sky lights the land\n- Merge remote-tracking branch 'origin/main' into planet-next\n- Join the airships that push clouds aside with the drifting clouds\n- Merge main, with the planet clouds, into the cloud force\n- Clouds: weather from the time, the day and a seed; wind for the sea; clouds in the planet's level"
+    "LastUpdate": 1798290842,
+    "Changelog": "- Dyes: show housing's dyes as the game does (#203)\n- Skin relief: no pinch at the tail, scales that stand on a grown build; Customize+ turns the right way round (#198)"
   }
 ]
