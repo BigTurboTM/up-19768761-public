@@ -3,7 +3,7 @@
     "Author": "uPose",
     "Name": "uPose",
     "InternalName": "uPose",
-    "AssemblyVersion": "0.1.0.330",
+    "AssemblyVersion": "0.1.0.331",
     "Description": "Captures a character exactly as it is drawn right now, with its gear, mods and pose, and sends it to the uPose plugin in Unreal Engine 5.9. Works in GPose and outside it. A personal tool that is not distributed.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -22,13 +22,13 @@
     "LoadPriority": 0,
     "Punchline": "Send a character from the game to Unreal Engine with one button.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.330/uPose-0.1.0.330.zip",
-    "DownloadLinkUpdate": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.330/uPose-0.1.0.330.zip",
-    "DownloadLinkTesting": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.330/uPose-0.1.0.330.zip",
+    "DownloadLinkInstall": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.331/uPose-0.1.0.331.zip",
+    "DownloadLinkUpdate": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.331/uPose-0.1.0.331.zip",
+    "DownloadLinkTesting": "https://github.com/BigTurboTM/up-19768761-public/releases/download/v0.1.0.331/uPose-0.1.0.331.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798491201,
-    "Changelog": "- Effects window: the game's effects by picture, layer by layer, placed in any level (#217)\n- Conversions window: a tick box and a Retry for each conversion, one Convert button (#211)\n- Prop picker: the game's cutscene, event, map and handheld props in Unreal (#216)"
+    "LastUpdate": 1798504884,
+    "Changelog": "- Batch: clothes, housing pieces, ReShade, texture sharpening, conversions without a bare copy, shade, Convert memory (#221)"
   }
 ]
